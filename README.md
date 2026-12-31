@@ -9,7 +9,8 @@ A record of completed learning, course certificates and module achievements. Cou
 
 | Achievement | Provider | Date | Type | Link |
 |---|---|---|---|---|
-| Introduction to GitHub Copilot | Microsoft Learn | 31 Dec 2026 | Module achievement | [Course page](https://learn.microsoft.com/en-gb/training/modules/introduction-to-github-copilot/7-summary?source=learn#completion) |
+| Introduction to GitHub Copilot | Microsoft Learn | 31 Dec 2026 | Module achievement | [Badge](https://learn.microsoft.com/api/achievements/share/en-gb/DEEPAKKUMAR-5131/2SBH9PCV?sharingId=23E4333E149164EA) |
+| Responsible AI with GitHub Copilot | Microsoft Learn | 31 Dec 2026 | Module achievement | [Badge](https://learn.microsoft.com/api/achievements/share/en-gb/DEEPAKKUMAR-5131/HVAJJJJ8?sharingId=23E4333E149164EA) |
 | AI Foundations | OpenAI Academy | Dec 2026 | Course completion | [Course page](https://academy.openai.com/home/courses/ai-foundations-dnq5w) |
 | Learn GitLab CI / CD with Docker & DevOps: obtain valuable DevOps skills. Build pipelines. | Udemy | Jul 2021 | Course certificate | [Certificate](https://udemy-certificate.s3.amazonaws.com/image/UC-d2a2e858-d62c-4ba6-83ea-e6ef641d1686.jpg) |
 | Eclipse Debugging Techniques And Tricks | Udemy | Dec 2020 | Course certificate | [Certificate](https://udemy-certificate.s3.amazonaws.com/image/UC-536f3669-1413-4355-8cc9-dd6a910ccd17.jpg) |
